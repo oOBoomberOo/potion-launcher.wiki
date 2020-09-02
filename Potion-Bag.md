@@ -14,4 +14,4 @@ You can press <kbd>F</kbd> while holding a potion bag to access its inventory.
 
 ![Unable to load image D:](https://i.imgur.com/TaQXKWL.png)
 
-> *The resulting item will show up as Knowledge Book but it will turn into Potion Launcher after you've taken it out.
+> *The resulting item will show up as **Knowledge Book** but it will turn into **Potion Bag** after you've taken it out.
