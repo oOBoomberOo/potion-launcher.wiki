@@ -1,13 +1,17 @@
-# Potion Bag
+# Potion Bag ![🦀](https://i.imgur.com/MZIPbXH.png)
 
 Potion bag is portable storage for your potions, a single bag can carry 9 potions in total and you can only store potion and glass bottles in this bag.
 
-## Usage
+## Usage ✏️
 
-To open a potion bag, press <kbd>F</kbd> while holding a potion bag. This will replace your hotbar with the content of the bag then press <kbd>F</kbd> again to close the potion bag and return the original state of your hotbar.
+You can press <kbd>F</kbd> while holding a potion bag to access its inventory.
 
-> **Warning**: Do not take the potion bag out of your offhand via the inventory menu! You will lose your item **permanently**!
+![Unable to load image D:](https://github.com/oOBoomberOo/potion-launcher/raw/master/assets/potion_bag_inventory.gif)
 
-## Crafting Recipe
+> Warning: **DO NOT** take the potion bag out of your offhand via the inventory menu! You will lose your item **permanently**!
 
-TODO
+## Crafting Recipe ![🦀](https://i.imgur.com/VpCAUQ7.png)
+
+![Unable to load image D:](https://i.imgur.com/TaQXKWL.png)
+
+> *The resulting item will show up as Knowledge Book but it will turn into Potion Launcher after you've taken it out.
